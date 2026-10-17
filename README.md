@@ -13,5 +13,7 @@ afk/offtab often w2i! i un/hide FREELY, move on!
 i'm easy to get along w/ but read my dni i beg
 </p>
 <p align="center">
+yes i block varkas (sometimes lol)
+<p align="center">
   <a  href="https://fluffle.cc/faelightgex">read byi!<3</a>⠀⠀⠀⠀⠀⠀
      <a  href="https://faelightgex.atabook.org">sign ata!<3</a>
