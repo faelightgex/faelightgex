@@ -7,10 +7,10 @@ faelight by lee i love yew chus
 any int & ships, c+h enc anytime w/ me!
 </p>
 <p align="center">
-afk/offtab often w2i! i un/hide FREELY, move on!
+afk/offtab often w2i! i un/block FREELY, move on!
 </p>
 <p align="center">
-i'm easy to get along w/ but read my dni i beg
+i'm vv easy to get along w/ but read my dni i BEG
 </p>
 <p align="center">
 yes i block varkas (sometimes lol)
