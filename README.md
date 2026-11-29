@@ -1,7 +1,7 @@
 <p align="center">
-faelight by lee i love yew chus
+faelight by biishounens on x
 <p align="center">
-  <img src="https://i.imgur.com/UwDBSGn.png" width=400px >  
+  <img src="https://pbs.twimg.com/media/HSj4w7ibgAASJnN?format=jpg&name=large" width=700px >  
 </p>
 <p align="center">
 any int & ships, c+h enc anytime w/ me!
